@@ -2,7 +2,7 @@
 
 Some content should be here.
 
-[Details about Playground]
+[Details about Playground](Playground Details)
 
 
 
